@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Halaman Tidak Ditemukan | MOTIF 2026</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#8c1d18" />
+    <script>
+      (function () {
+        var keep = 0;
+        var l = window.location;
+        var parts = l.pathname.split('/');
+        var baseParts = parts.slice(0, 1 + keep);
+        var routeParts = parts.slice(1 + keep);
+        var route = '/' + routeParts.join('/');
+        if (route !== '/' && !route.endsWith('/404.html')) {
+          var target =
+            l.protocol +
+            '//' +
+            l.hostname +
+            (l.port ? ':' + l.port : '') +
+            baseParts.join('/') +
+            '/#' +
+            route;
+          l.replace(target);
+        }
+      })();
+    </script>
+    <style>
+      body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,-apple-system,sans-serif;background:#0d1b2a;color:#f8fafc;padding:24px;text-align:center}
+      .card{max-width:440px;padding:32px;border-radius:20px;background:#14283c;border:1px solid #1e3a52}
+      a{display:inline-block;margin-top:16px;padding:10px 20px;border-radius:999px;background:#8c1d18;color:#fff;text-decoration:none;font-weight:600}
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Halaman Tidak Ditemukan</h1>
+      <p>Rute yang diminta tidak tersedia untuk MOTIF 2026.</p>
+      <a href="/">Kembali ke Beranda</a>
+    </div>
+  </body>
+</html>

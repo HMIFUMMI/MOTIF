@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://motif.hmifummi.my.id/sitemap.xml

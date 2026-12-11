@@ -1,0 +1,42 @@
+{
+  "id": "motif-2026",
+  "year": 2026,
+  "name": "MOTIF 2026",
+  "title": "Masa Orientasi Teknik Informatika 2026",
+  "theme": "Menanamkan Karakter yang Beretika dan Mandiri dengan Jiwa Kepemimpinan untuk Menumbuhkan Rasa Kekeluargaan.",
+  "description": "Buat dan bagikan Twibbon resmi Masa Orientasi Teknik Informatika (MOTIF) 2026 HMIF Universitas Muhammadiyah Sukabumi.",
+  "assets": {
+    "hmifLogo": "/assets/shared/LogoHMIF.webp",
+    "ummiLogo": "/assets/shared/LogoUMMI.webp",
+    "cabinetLogo": "/assets/MOTIF-2026/LogoKabinet.webp",
+    "motifLogo": "/assets/MOTIF-2026/LogoMOTIF-2026.webp",
+    "mascotImage": "/assets/MOTIF-2026/MaskotMOTIF-2026.webp"
+  },
+  "templates": [
+    {
+      "id": "motif-2026-main",
+      "name": "Twibbon Resmi MOTIF 2026",
+      "description": "Frame resmi peserta Masa Orientasi Teknik Informatika 2026 HMIF UMMI.",
+      "image": "/assets/MOTIF-2026/templates/MOTIF-2026.png"
+    }
+  ],
+  "display": {
+    "accentColor": "#8c1d18",
+    "cabinetLogoSurface": "dark",
+    "motifLogoSurface": "light",
+    "welcomeTitle": "Selamat Datang Mahasiswa Baru 2026!",
+    "mascotBubble": "Ayo, buat Twibbon kamu sekarang!",
+    "ctaLabel": "Buat Twibbon Sekarang",
+    "shareCaption": "[MASA ORIENTASI TEKNIK INFORMATIKA 2026]\n\n/**\n * Membuka JavaScript, menjalankan program,\n * Menyusun kode dengan penuh ketelitian.\n * MOTIF hadir membawa pengalaman,\n * Menyatukan kita dalam satu kekeluargaan.\n */\nconst peserta = {\n    nama: \"[Nama Kamu]\",\n    programStudi: \"S1 Teknik Informatika\",\n    universitas: \"Universitas Muhammadiyah Sukabumi\",\n    kegiatan: \"MOTIF 2026\"\n};\n\nconsole.log(`Hello, MOTIF 2026! I'm ${peserta.nama}.`);\nconsole.log(\"Building Character, Leading with Ethics, Growing as One Family!\");\nconsole.log(`Mahasiswa ${peserta.programStudi} - ${peserta.universitas}.`);\nconsole.log(`Ready to learn, grow, and make memories together!`);\n\nDengan semangat belajar, berproses, dan berkembang bersama, mari kita wujudkan tema MOTIF 2026:\n\n\"Menanamkan Karakter yang Beretika dan Mandiri dengan Jiwa Kepemimpinan untuk Menumbuhkan Rasa Kekeluargaan.\"\n\n\"Kurang cerdas dapat diperbaiki dengan belajar, kurang cakap dapat dihilangkan dengan pengalaman. Namun, tidak jujur sulit diperbaiki.\"\n\n— Mohammad Hatta\n\nPanitia MOTIF 2026\n[Daftar Panitia]\n\n#MOTIF2026 #TeknikInformatika #UMMI #UniversitasMuhammadiyahSukabumi #BuildingCharacter",
+    "videoTemplateUrl": "",
+    "videoTemplate": {
+      "src": "/assets/MOTIF-2026/templates/VideoTemplate.mp4",
+      "portalStartSec": 8.2,
+      "portalCenterX": 0.5,
+      "portalCenterY": 0.5926,
+      "portalColor": "#781813",
+      "endHoldSec": 1.7,
+      "spinDegrees": -180
+    }
+  }
+}
